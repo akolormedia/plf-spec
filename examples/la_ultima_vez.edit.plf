@@ -28,11 +28,13 @@ CLIPS:
   CLP007  file:LUV_C002.mp4  tc:00:07:45:03
   CLP008  file:LUV_D001.mp4  tc:00:00:00:00
 
+
 i:0.00    o:38.50    T:SCN  id:SC01
 i:0.00    o:10.00    T:SH   id:s01  shot:MCU  loc:int-car-parked  trans_i:FI  trans_o:CT  cam:sta  mood:mel  raw:CLP001@0.00-10.00
 i:0.00    o:10.00    T:EL   sh:s01  subj:A1  attr:hands-on-steering-wheel gripping not-moving looking-forward
 i:0.00    o:10.00    T:AMB  src:car-engine-idle  dieg:D  lvl:2  mood:mel
 i:0.00    o:487.40  T:USR  type:note  "Featurette-length drama. Aspect ratio 2.39:1. Naturalistic lighting throughout."
+i:0.00    o:132.00   T:USR  type:note  "Act 1. Interior lighting: natural window light only. Cool tone for emotional distance."
 i:5.00    o:10.00    T:DLG  spk:A1  tone:internal-whisper
 i:5.00    o:5.60     T:W    spk:A1  "Ya"
 i:5.60    o:6.00     T:W    spk:A1  "estamos"
@@ -45,7 +47,6 @@ i:22.00   o:30.00    T:EL   sh:s03  subj:A1  attr:small walking-toward-front-doo
 i:30.00   o:38.50    T:SH   id:s04  shot:CU  loc:int-car-parked  trans_i:CT  trans_o:DISS  cam:sta  mood:mel  raw:CLP001@22.00-30.50
 i:30.00   o:38.50    T:EL   sh:s04  subj:A1  attr:hand-on-doorknob hesitating close-on-hand
 i:30.00   o:38.50    T:TAG  lbl:hesitation,threshold-moment
-
 i:38.50   o:132.00   T:SCN  id:SC02
 i:38.50   o:52.00    T:SH   id:s05  shot:MLS  loc:int-casa-sala  trans_i:DISS  trans_o:CT  cam:pan  mood:mel  raw:CLP003@0.00-13.50
 i:38.50   o:52.00    T:EL   sh:s05  subj:A1  attr:entering looking-around slow
@@ -68,21 +69,21 @@ i:100.00  o:115.00   T:MUS  src:violin-theme-sparse  dieg:ND  lvl:3  mood:sad  k
 i:115.00  o:132.00   T:SH   id:s10  shot:MLS  loc:int-casa-sala  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP005@15.00-32.00
 i:115.00  o:132.00   T:EL   sh:s10  subj:A1  attr:getting-up placing-photo-on-table walking-to-hallway
 i:115.00  o:132.00   T:ACT  subj:A1  act:stands-up-walks-to-mothers-room  arc:approach
-
 i:132.00  o:232.00   T:SCN  id:SC03
 i:132.00  o:148.00   T:SH   id:s11  shot:MCU  loc:int-casa-habitacion-madre  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP006@0.00-16.00
 i:132.00  o:148.00   T:EL   sh:s11  subj:A1  attr:standing-at-doorway looking-into-room
 i:132.00  o:148.00   T:AMB  src:room-silence-heavy  dieg:D  lvl:1  mood:mel
+i:132.00  o:350.00   T:USR  type:note  "Act 2. Warmer tones. Candlelight and dusk create intimacy for the letter revelation."
 i:148.00  o:165.00   T:SH   id:s12  shot:LS  loc:int-casa-habitacion-madre  trans_i:CT  trans_o:CT  cam:pan  mood:mel  raw:CLP006@16.00-33.00
 i:148.00  o:165.00   T:EL   sh:s12  subj:A1  attr:entering-room touching-bedsheets trailing-fingers
 i:148.00  o:165.00   T:ACT  subj:A1  act:enters-room-touches-belongings  arc:discovery
 i:165.00  o:182.00   T:SH   id:s13  shot:MCU  loc:int-casa-habitacion-madre  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP006@33.00-50.00
 i:165.00  o:182.00   T:EL   sh:s13  subj:A1  attr:kneeling-by-bed reaching-under
+i:165.00  o:182.00   T:TAG  lbl:discovery,suspense
 i:175.00  o:182.00   T:DLG  spk:A1  tone:surprise
 i:175.00  o:175.50  T:W    spk:A1  "Que"
 i:175.50  o:176.00  T:W    spk:A1  "es"
 i:176.00  o:176.50  T:W    spk:A1  "esto."
-i:165.00  o:182.00   T:TAG  lbl:discovery,suspense
 i:182.00  o:200.00   T:SH   id:s14  shot:CU  loc:int-casa-habitacion-madre  trans_i:CT  trans_o:CT  cam:push  mood:mel  raw:CLP007@0.00-18.00
 i:182.00  o:200.00   T:EL   sh:s14  obj:caja-zapatos  attr:old-worn dusty tied-with-ribbon under-bed-pulled-out
 i:182.00  o:200.00   T:EL   sh:s14  subj:A1  attr:hands-on-box pulling-it-out slowly
@@ -93,10 +94,10 @@ i:200.00  o:232.00   T:ACT  subj:A1  act:opens-shoebox-finds-letter-and-rose  ar
 i:200.00  o:220.00   T:EL   sh:s15  obj:carta  attr:worn-folded handwritten ink-faded
 i:200.00  o:220.00   T:EL   sh:s15  obj:rosa-roja  attr:dried-petals fragile pressed-between-paper
 i:200.00  o:220.00   T:TAG  lbl:keepsake,emotional-discovery
+i:200.00  o:232.00   T:USR  type:inst  "The shoebox reveal needs a slow push-in. Extend s16 to at least 15 seconds."
 i:220.00  o:232.00   T:SH   id:s16  shot:ECU  loc:int-casa-habitacion-madre  trans_i:CT  trans_o:DISS  cam:sta  mood:mel  raw:CLP007@38.00-50.00
 i:220.00  o:232.00   T:EL   sh:s16  subj:A1  attr:fingers-on-letter trembling
 i:220.00  o:232.00   T:EL   sh:s16  obj:carta  attr:envelope-addressed-to-laura handwriting-mothers
-
 i:232.00  o:350.00   T:SCN  id:SC04
 i:232.00  o:252.00   T:SH   id:s17  shot:MLS  loc:int-casa-sala  trans_i:DISS  trans_o:CT  cam:sta  mood:mel  raw:CLP008@0.00-20.00
 i:232.00  o:252.00   T:EL   sh:s17  subj:A1  attr:sitting-on-couch letter-in-hand sunlight-fading-through-window
@@ -129,24 +130,25 @@ i:280.00  o:310.00   T:SH   id:s20  shot:LS  loc:int-casa-sala  trans_i:CT  tran
 i:280.00  o:310.00   T:EL   sh:s20  subj:A1  attr:reading-on couch-alone dusk-room-darkening
 i:280.00  o:310.00   T:DLG  spk:V1  tone:confessional
 i:280.00  o:280.50  T:W    spk:V1  "Tu"
+i:280.00  o:310.00   T:TAG  lbl:revelation,truth
 i:280.50  o:281.00  T:W    spk:V1  "padre"
 i:281.00  o:281.50  T:W    spk:V1  "no"
 i:281.50  o:282.00  T:W    spk:V1  "era"
 i:282.00  o:282.50  T:W    spk:V1  "quien"
 i:282.50  o:283.00  T:W    spk:V1  "creiamos."
-i:280.00  o:310.00   T:TAG  lbl:revelation,truth
 i:310.00  o:335.00   T:SH   id:s21  shot:MCU  loc:int-casa-sala  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP008@58.20-83.20
 i:310.00  o:335.00   T:EL   sh:s21  subj:A1  attr:letter-on-lap staring-at-wall processing
 i:310.00  o:335.00   T:ACT  subj:A1  act:sits-in-silence-processing-revelation  arc:collapse
 i:335.00  o:350.00   T:SH   id:s22  shot:ECU  loc:int-casa-sala  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP008@83.20-98.20
 i:335.00  o:350.00   T:EL   sh:s22  obj:rosa-roja  attr:dried-fragile on-letter soft-light
 i:335.00  o:350.00   T:TAG  lbl:symbol,rose,mothers-love
-
+i:335.00  o:350.00   T:USR  type:inst  "Consider a slow dissolve from the dried rose ECU to Laura's face for emotional continuity."
 i:350.00  o:434.80   T:SCN  id:SC05
 i:350.00  o:370.00   T:SH   id:s23  shot:LS  loc:ext-jardin  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP002@8.00-28.00
 i:350.00  o:370.00   T:EL   sh:s23  subj:A1  attr:sitting-on-garden-bench night-air wrapped-in-blanket
 i:350.00  o:370.00   T:AMB  src:night-crickets  dieg:D  lvl:3  mood:mel
 i:350.00  o:370.00   T:ACT  subj:A1  act:sits-in-garden-in-darkness  arc:withdrawal
+i:350.00  o:434.80   T:USR  type:note  "Garden scene. Night exterior. Practical porch light only."
 i:370.00  o:395.00   T:SH   id:s24  shot:MLS  loc:ext-jardin  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP003@29.50-54.50
 i:370.00  o:395.00   T:EL   sh:s24  subj:A2  attr:arriving-with-tupperware walking-through-gate
 i:380.00  o:390.00   T:DLG  spk:A2  tone:warm-concerned
@@ -161,31 +163,30 @@ i:395.00  o:420.00   T:TAG  lbl:friendship,comfort,neighbor
 i:420.00  o:434.80   T:SH   id:s26  shot:MCU  loc:ext-jardin  trans_i:CT  trans_o:DISS  cam:sta  mood:mel  raw:CLP004@57.00-71.80
 i:420.00  o:434.80   T:EL   sh:s26  subj:A1  attr:looking-at-isabel expression-grateful
 i:420.00  o:434.80   T:EL   sh:s26  subj:A2  attr:looking-back expression-understanding silent
-i:434.80  o:434.80   T:USR  type:q    "Does the raw footage have any wider shots of the garden at night that could establish the house exterior better?"
-
+i:434.80  o:440.00   T:USR  type:q    "Does the raw footage have any wider shots of the garden at night that could establish the house exterior better?"
 i:434.80  o:480.00   T:SCN  id:SC06
 i:434.80  o:452.00   T:SH   id:s27  shot:MCU  loc:int-casa-sala  trans_i:DISS  trans_o:CT  cam:sta  mood:mel  raw:CLP006@50.00-67.20
 i:434.80  o:452.00   T:EL   sh:s27  subj:A1  attr:sitting-at-table letter-in-front-of-her
 i:434.80  o:452.00   T:EL   sh:s27  subj:A2  attr:sitting-across-table listening
 i:434.80  o:452.00   T:DLG  spk:A1  tone:confessional
 i:434.80  o:435.20  T:W    spk:A1  "Mi"
+i:434.80  o:452.00   T:TAG  lbl:confession,friendship
+i:434.80  o:580.00   T:USR  type:note  "Resolution. Dawn light builds from dark blue to warm gold."
 i:435.20  o:435.60  T:W    spk:A1  "madre"
 i:435.60  o:436.40  T:W    spk:A1  "me"
 i:436.40  o:436.80  T:W    spk:A1  "escribio"
 i:436.80  o:437.00  T:W    spk:A1  "una"
 i:437.00  o:437.60  T:W    spk:A1  "carta."
-i:434.80  o:452.00   T:TAG  lbl:confession,friendship
 i:452.00  o:480.00   T:SH   id:s28  shot:LS  loc:int-casa-sala  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP006@67.20-95.20
 i:452.00  o:480.00   T:EL   sh:s28  subj:A1  attr:talking animated tearful-but-relieved
 i:452.00  o:480.00   T:EL   sh:s28  subj:A2  attr:listening nodding reaching-for-lauras-hand
 i:452.00  o:480.00   T:ACT  subj:A1  act:confesses-letter-contents-to-isabel  arc:transformation
 i:475.00  o:480.00   T:DLG  spk:A2  tone:gentle
 i:475.00  o:475.40  T:W    spk:A2  "No"
-i:475.40  o:475.80  T:W    spk:A2  "estas"
-i:475.80  o:476.50  T:W    spk:A2  "sola."
 i:475.00  o:480.00   T:MUS  src:cello-theme-soft  dieg:ND  lvl:2  mood:mel  key:G
 i:475.00  o:480.00   T:TAG  lbl:connection,support,emotional-resolution
-
+i:475.40  o:475.80  T:W    spk:A2  "estas"
+i:475.80  o:476.50  T:W    spk:A2  "sola."
 i:480.00  o:532.00   T:SCN  id:SC07
 i:480.00  o:498.00   T:SH   id:s29  shot:MLS  loc:int-casa-habitacion-madre  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP007@50.00-68.00
 i:480.00  o:498.00   T:EL   sh:s29  subj:A1  attr:entering-room-alone dawn-light-through-curtains
@@ -194,18 +195,17 @@ i:480.00  o:532.00   T:TAG  lbl:closure,mother
 i:498.00  o:520.00   T:SH   id:s30  shot:MCU  loc:int-casa-habitacion-madre  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP007@68.00-90.00
 i:498.00  o:520.00   T:EL   sh:s30  subj:A1  attr:sitting-on-bed holding-rosa-roja
 i:498.00  o:520.00   T:EL   sh:s30  obj:carta  attr:on-pillow beside-laura
+i:498.00  o:520.00   T:ACT  subj:A1  act:sits-on-mothers-bed-forgives  arc:threshold
 i:510.00  o:518.00   T:DLG  spk:A1  tone:peaceful
 i:510.00  o:510.50  T:W    spk:A1  "Te"
 i:510.50  o:511.30  T:W    spk:A1  "perdono."
 i:511.30  o:512.00  T:W    spk:A1  "Y"
 i:512.00  o:512.40  T:W    spk:A1  "te"
 i:512.40  o:513.50  T:W    spk:A1  "entiendo."
-i:498.00  o:520.00   T:ACT  subj:A1  act:sits-on-mothers-bed-forgives  arc:threshold
 i:520.00  o:532.00   T:SH   id:s31  shot:ECU  loc:int-casa-habitacion-madre  trans_i:CT  trans_o:DISS  cam:sta  mood:mel  raw:CLP007@90.00-102.00
 i:520.00  o:532.00   T:EL   sh:s31  obj:rosa-roja  attr:placed-on-pillow next-to-letter soft-dawn-light
 i:520.00  o:532.00   T:MUS  src:cello-theme-soft  dieg:ND  lvl:2  mood:mel  key:G
 i:520.00  o:532.00   T:TAG  lbl:offering,symbolic-gesture,goodbye
-
 i:532.00  o:580.00   T:SCN  id:SC08
 i:532.00  o:550.00   T:SH   id:s32  shot:LS  loc:ext-jardin  trans_i:DISS  trans_o:CT  cam:sta  mood:ale  raw:CLP002@28.00-46.00
 i:532.00  o:550.00   T:EL   sh:s32  subj:A1  attr:walking-out-front-door canvas-bag-on-shoulder
@@ -213,19 +213,20 @@ i:532.00  o:550.00   T:AMB  src:morning-birds  dieg:D  lvl:3  mood:ale
 i:532.00  o:550.00   T:TAG  lbl:new-beginning,morning
 i:550.00  o:568.00   T:SH   id:s33  shot:MCU  loc:ext-jardin  trans_i:CT  trans_o:CT  cam:sta  mood:ale  raw:CLP002@46.00-64.00
 i:550.00  o:568.00   T:EL   sh:s33  subj:A1  attr:pausing-at-gate looking-back-at-house
+i:550.00  o:568.00   T:ACT  subj:A1  act:pauses-at-gate-looks-back  arc:warmth
 i:555.00  o:562.00   T:DLG  spk:A1  tone:serene
 i:555.00  o:555.60  T:W    spk:A1  "Gracias"
 i:555.60  o:556.00  T:W    spk:A1  "por"
 i:556.00  o:556.60  T:W    spk:A1  "todo."
-i:550.00  o:568.00   T:ACT  subj:A1  act:pauses-at-gate-looks-back  arc:warmth
 i:568.00  o:580.00   T:SH   id:s34  shot:ELS  loc:ext-jardin  trans_i:CT  trans_o:FD  cam:crane  mood:ale  raw:CLP002@64.00-76.00
 i:568.00  o:580.00   T:EL   sh:s34  subj:A1  attr:walking-away-from-house small morning-light warm
 i:568.00  o:580.00   T:MUS  src:cello-theme-soft  dieg:ND  lvl:3  mood:ale  key:C
 i:568.00  o:580.00   T:TAG  lbl:ending,transformation,leaving-home
 
-i:0.00    o:132.00   T:USR  type:note  "Act 1. Interior lighting: natural window light only. Cool tone for emotional distance."
-i:132.00  o:350.00   T:USR  type:note  "Act 2. Warmer tones. Candlelight and dusk create intimacy for the letter revelation."
-i:350.00  o:434.80   T:USR  type:note  "Garden scene. Night exterior. Practical porch light only."
-i:434.80  o:580.00   T:USR  type:note  "Resolution. Dawn light builds from dark blue to warm gold."
-i:200.00  o:232.00   T:USR  type:inst  "The shoebox reveal needs a slow push-in. Extend s16 to at least 15 seconds."
-i:335.00  o:350.00   T:USR  type:inst  "Consider a slow dissolve from the dried rose ECU to Laura's face for emotional continuity."
+
+
+
+
+
+
+
