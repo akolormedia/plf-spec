@@ -1,0 +1,128 @@
+PLF1.0 proj:SolEnLaPlaya fps:24 ar:16:9 dur:332.16 src:editado ref:SolEnLaPlaya.raw.plf
+ctx:"Carlos returns to the beach where he last saw her. Memory and present collide as he confronts what he could not say."
+
+CAST:
+  A1  nombre:Carlos  desc:man mid-30s dark-hair worn-brown-jacket tired-eyes
+  A2  nombre:Elena  desc:woman late-20s long-black-hair white-dress barefoot smile-soft
+  X1  nombre:Figura  desc:silhouette shoreline-end dusk anonymous distant
+
+SCENES:
+  SC01  loc:ext-beach-sunset  time:atardecer  act:1  desc:"Carlos arrives alone at the beach."
+  SC02  loc:ext-beach-day  time:mediodia  act:1  desc:"Memory: Carlos and Elena together by the shore."
+  SC03  loc:ext-beach-sunset  time:atardecer  act:2  desc:"Carlos faces the empty shoreline. Closure."
+
+CLIPS:
+  CLP001  file:SOL_A001.mp4  tc:00:05:23:12
+  CLP002  file:SOL_A002.mp4  tc:00:10:45:06
+  CLP003  file:SOL_B001.mp4  tc:00:00:00:00
+  CLP004  file:SOL_A004.mp4  tc:00:15:12:18
+  CLP005  file:SOL_B005.mp4  tc:00:02:30:08
+  CLP006  file:SOL_A006.mp4  tc:00:22:08:04
+
+i:0.00    o:121.40   T:SCN  id:SC01
+i:0.00    o:4.12    T:SH   id:s01  shot:ELS  loc:ext-beach-sunset  trans_i:FI  trans_o:CT  cam:sta  mood:mel  raw:CLP001@0.00-4.12
+i:0.00    o:36.00   T:ACT  subj:A1  act:walks-toward-shoreline  arc:approach
+i:0.00    o:4.12    T:EL   sh:s01  subj:A1  attr:silhouette-only dist-far walking-toward-water
+i:0.00    o:332.16  T:AMB  src:ocean-waves-medium  dieg:D  lvl:3  mood:mel
+i:4.12    o:12.50   T:SH   id:s02  shot:MS  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:track  mood:mel  raw:CLP001@4.12-12.50
+i:4.12    o:12.50   T:EL   sh:s02  subj:A1  attr:walking profile face-lit-warm dist-mid
+i:12.50   o:22.00   T:SH   id:s03  shot:MCU  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP001@12.50-22.00
+i:12.50   o:22.00   T:EL   sh:s03  subj:A1  attr:stopped looking-at-ocean expression-pensive
+i:22.00   o:36.00   T:SH   id:s04  shot:LS  loc:ext-beach-sunset  trans_i:CT  trans_o:DISS  cam:sta  mood:mel  raw:CLP001@22.00-36.00
+i:22.00   o:36.00   T:EL   sh:s04  subj:A1  attr:standing-still back-to-camera ocean-before-him
+i:36.00   o:36.00   T:SH   id:s05  shot:CU  loc:ext-beach-sunset  trans_i:DISS  trans_o:CT  cam:sta  mood:mel  raw:CLP002@0.00-2.50
+i:36.00   o:38.50   T:EL   sh:s05  subj:A1  attr:face close eyes-closed expression-pain
+i:36.00   o:38.50   T:SH   id:s05b  shot:CU  loc:ext-beach-sunset  trans_i:DISS  trans_o:CT  cam:sta  mood:mel  raw:CLP002@0.00-2.50
+i:38.50   o:47.20   T:SH   id:s06  shot:MLS  loc:ext-beach-sunset  trans_i:CT  trans_o:DISS  cam:sta  mood:mel  raw:CLP002@2.50-11.20
+i:38.50   o:47.20   T:EL   sh:s06  subj:A1  attr:kneeling sand-in-hand letting-it-fall
+i:38.50   o:47.20   T:ACT  subj:A1  act:kneels-lets-sand-slip-through-fingers  arc:collapse
+i:38.50   o:47.20   T:TAG  lbl:emotional-breakdown,symbolic-gesture
+
+i:47.20   o:110.00  T:SCN  id:SC02
+i:47.20   o:60.00   T:SH   id:s07  shot:ELS  loc:ext-beach-day  trans_i:DISS  trans_o:CT  cam:sta  mood:ale  raw:CLP003@0.00-12.80
+i:47.20   o:60.00   T:AMB  src:ocean-waves-light  dieg:D  lvl:2  mood:ale
+i:47.20   o:60.00   T:EL   sh:s07  subj:A2  attr:running toward-water laughing arms-open
+i:47.20   o:60.00   T:EL   sh:s07  subj:A1  attr:chasing behind smiling
+i:47.20   o:110.00  T:ACT  subj:A1  act:plays-with-elena-on-beach  arc:warmth
+i:47.20   o:110.00  T:ACT  subj:A2  act:plays-with-carlos-on-beach  arc:warmth
+i:47.20   o:110.00  T:TAG  lbl:memory,joy,contrast
+i:60.00   o:70.20   T:SH   id:s08  shot:MS  loc:ext-beach-day  trans_i:CT  trans_o:CT  cam:hh  mood:ale  raw:CLP003@12.80-23.00
+i:60.00   o:70.20   T:EL   sh:s08  subj:A1  attr:splashing-water playful
+i:60.00   o:70.20   T:EL   sh:s08  subj:A2  attr:splashing-back laughing-wet-hair
+i:70.20   o:86.50   T:SH   id:s09  shot:MCU  loc:ext-beach-day  trans_i:CT  trans_o:CT  cam:sta  mood:rom  raw:CLP004@0.00-16.30
+i:70.20   o:86.50   T:EL   sh:s09  subj:A1  attr:sitting-on-sand looking-at-elena
+i:70.20   o:86.50   T:EL   sh:s09  subj:A2  attr:sitting-on-sand looking-back smile-soft
+i:75.00   o:83.00   T:MUS  src:guitar-theme-warm  dieg:ND  lvl:3  mood:rom  key:G
+i:80.00   o:86.50   T:DLG  spk:A1  tone:tender
+i:80.00   o:80.40   T:W    spk:A1  "No"
+i:80.40   o:80.80   T:W    spk:A1  "quiero"
+i:80.80   o:81.20   T:W    spk:A1  "que"
+i:81.20   o:81.50   T:W    spk:A1  "esto"
+i:81.50   o:82.30   T:W    spk:A1  "termine."
+i:82.30   o:86.50   T:DLG  spk:A2  tone:reassuring
+i:82.30   o:82.80   T:W    spk:A2  "No"
+i:82.80   o:83.10   T:W    spk:A2  "va"
+i:83.10   o:83.30   T:W    spk:A2  "a"
+i:83.30   o:83.80   T:W    spk:A2  "terminar."
+i:80.00   o:86.50   T:TAG  lbl:romantic-moment,promise
+i:86.50   o:98.00   T:SH   id:s10  shot:Ls  loc:ext-beach-day  trans_i:CT  trans_o:CT  cam:sta  mood:rom  raw:CLP004@16.30-27.80
+i:86.50   o:98.00   T:EL   sh:s10  subj:A1  attr:walking-hand-in-hand shoreline-distance
+i:86.50   o:98.00   T:EL   sh:s10  subj:A2  attr:walking-hand-in-hand shoreline-distance
+i:98.00   o:110.00  T:SH   id:s11  shot:ELS  loc:ext-beach-day  trans_i:CT  trans_o:DISS  cam:sta  mood:mel  raw:CLP005@0.00-12.00
+i:98.00   o:110.00  T:EL   sh:s11  subj:A1  attr:tiny walking-alone footprints-in-sand
+i:98.00   o:110.00  T:MUS  src:guitar-theme-warm  dieg:ND  lvl:2  mood:mel  key:G
+
+i:110.00  o:332.16  T:SCN  id:SC03
+i:110.00  o:121.40  T:SH   id:s12  shot:MCU  loc:ext-beach-sunset  trans_i:DISS  trans_o:CT  cam:sta  mood:mel  raw:CLP002@11.20-22.60
+i:110.00  o:121.40  T:EL   sh:s12  subj:A1  attr:eyes-open tears-streaming returning-to-present
+i:110.00  o:121.40  T:AMB  src:ocean-waves-medium  dieg:D  lvl:3  mood:mel
+i:110.00  o:121.40  T:TAG  lbl:return-to-present,crying
+i:121.40  o:140.00  T:SH   id:s13  shot:LS  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:pan  mood:mel  raw:CLP002@22.60-41.20
+i:121.40  o:140.00  T:EL   sh:s13  subj:A1  attr:walking-along-shore slow
+i:121.40  o:140.00  T:ACT  subj:A1  act:walks-along-shoreline-reflective  arc:withdrawal
+i:140.00  o:158.00  T:SH   id:s14  shot:CU  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:sta  mood:sad  raw:CLP006@0.00-18.00
+i:140.00  o:158.00  T:EL   sh:s14  subj:A1  attr:stopping picking-up-seashell
+i:145.00  o:155.00  T:DLG  spk:A1  tone:quiebre
+i:145.00  o:145.40  T:W    spk:A1  "Siempre"
+i:145.40  o:145.90  T:W    spk:A1  "dijiste"
+i:145.90  o:146.30  T:W    spk:A1  "que"
+i:146.30  o:146.80  T:W    spk:A1  "volverias."
+i:145.00  o:155.00  T:TAG  lbl:spoken-to-memory,emotional-peak
+i:158.00  o:175.00  T:SH   id:s15  shot:MLS  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:push  mood:sad  raw:CLP006@18.00-35.00
+i:158.00  o:175.00  T:EL   sh:s15  subj:A1  attr:seashell-in-hand looking-at-it close
+i:175.00  o:190.00  T:SH   id:s16  shot:MCU  loc:ext-beach-sunset  trans_i:CT  trans_o:DISS  cam:sta  mood:mel  raw:CLP006@35.00-50.00
+i:175.00  o:190.00  T:EL   sh:s16  subj:A1  attr:pocketing-seashell looking-up-at-sky
+i:190.00  o:210.00  T:SH   id:s17  shot:ELS  loc:ext-beach-sunset  trans_i:DISS  trans_o:CT  cam:sta  mood:mel  raw:CLP001@36.00-56.00
+i:190.00  o:210.00  T:EL   sh:s17  subj:A1  attr:small silhouette-on-horizon
+i:190.00  o:210.00  T:EL   sh:s17  subj:X1  attr:silhouette far-end-of-shoreline looking-toward-carlos
+i:190.00  o:210.00  T:TAG  lbl:mystery,silhouette,ambiguous-presence
+i:210.00  o:232.00  T:SH   id:s18  shot:LS  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:track  mood:ten  raw:CLP002@41.20-63.20
+i:210.00  o:232.00  T:EL   sh:s18  subj:A1  attr:walking-toward-silhouette determined
+i:210.00  o:232.00  T:ACT  subj:A1  act:walks-toward-mysterious-figure  arc:approach
+i:232.00  o:248.00  T:SH   id:s19  shot:MCU  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:sta  mood:neu  raw:CLP004@27.80-43.80
+i:232.00  o:248.00  T:EL   sh:s19  subj:A1  attr:stopping squinting expression-confused
+i:232.00  o:248.00  T:EL   sh:s19  subj:X1  attr:gone vanished empty-shoreline
+i:248.00  o:268.00  T:SH   id:s20  shot:LS  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:pan  mood:mel  raw:CLP005@12.00-32.00
+i:248.00  o:268.00  T:EL   sh:s20  subj:A1  attr:standing-alone empty-beach sun-setting
+i:248.00  o:268.00  T:MUS  src:piano-theme-melancholic  dieg:ND  lvl:4  mood:mel  key:Am
+i:268.00  o:290.00  T:SH   id:s21  shot:CU  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP006@50.00-72.00
+i:268.00  o:290.00  T:EL   sh:s21  subj:A1  attr:face close expression-peaceful slight-smile
+i:268.00  o:290.00  T:TAG  lbl:acceptance,closure
+i:275.00  o:283.00  T:DLG  spk:A1  tone:serene
+i:275.00  o:275.50  T:W    spk:A1  "Gracias."
+i:275.50  o:276.00  T:W    spk:A1  "Por"
+i:276.00  o:276.40  T:W    spk:A1  "todo."
+i:290.00  o:312.00  T:SH   id:s22  shot:ELS  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:crane  mood:mel  raw:CLP003@23.00-45.00
+i:290.00  o:312.00  T:EL   sh:s22  subj:A1  attr:tiny walking-away from-shoreline toward-dunes
+i:290.00  o:312.00  T:ACT  subj:A1  act:walks-away-from-beach  arc:transformation
+i:312.00  o:322.00  T:SH   id:s23  shot:LS  loc:ext-beach-sunset  trans_i:CT  trans_o:CT  cam:sta  mood:mel  raw:CLP001@56.00-66.00
+i:312.00  o:322.00  T:EL   sh:s23  subj:A1  attr:climbing-dunes looks-back-once
+i:322.00  o:332.16  T:SH   id:s24  shot:ELS  loc:ext-beach-sunset  trans_i:CT  trans_o:FD  cam:sta  mood:mel  raw:CLP001@66.00-76.16
+i:322.00  o:332.16  T:EL   sh:s24  obj:empty-beach  attr:sun-below-horizon waves-gentle footprints-washing-away
+i:322.00  o:332.16  T:MUS  src:piano-theme-melancholic  dieg:ND  lvl:3  mood:mel  key:Am
+i:322.00  o:332.16  T:TAG  lbl:ending,cycle,return-to-silence
+
+i:0.00    o:121.40  T:USR  type:note  "Act 1. Color grade: cool, desaturated for present scenes. Warm, saturated for memory."
+i:47.20   o:110.00  T:USR  type:note  "Memory sequence. Golden hour light throughout. Contrast with present-day cool tones."
+i:92.40   o:104.00  T:USR  type:q    "Is there a closer shot of X1 in the raw footage around i:190-210?"
+i:175.00  o:190.00  T:USR  type:inst  "Consider extending this shot by 2s to let the gesture breathe."
