@@ -78,7 +78,7 @@ PLF-A1.0 proj:<name> dur:<float> sr:<int> ch:<int> ctx:"<English description>" [
 | `sr:` | Yes | int | Mix sample rate, e.g. `24000`. |
 | `ch:` | Yes | int | Output channels: `1` (mono) or `2` (stereo). |
 | `ctx:` | Yes | quoted string | English description of the piece. |
-| `app:` | No | string | Generating application ID, e.g. `jimmkarri`. |
+| `app:` | No | string | Generating application ID, e.g. `lukuma`. |
 | `appv:` | No | string | Application version. |
 | `ref:` | No | filename | Optional link to another `.plfa` file. |
 

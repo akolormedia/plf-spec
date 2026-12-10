@@ -1,4 +1,4 @@
-PLF-A1.0 proj:podcast-corto dur:12.40 sr:24000 ch:1 ctx:"A short podcast intro with cloned narration, a designed voice and a music bed." app:jimmkarri appv:0.1
+PLF-A1.0 proj:podcast-corto dur:12.40 sr:24000 ch:1 ctx:"A short podcast intro with cloned narration, a designed voice and a music bed." app:lukuma appv:0.1
 
 VOICES:
   V1  nombre:Paulina  kind:cloned  vid:v_123  lang:es  desc:cloned-spanish-warm
