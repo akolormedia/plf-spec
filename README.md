@@ -144,7 +144,7 @@ i:0.00  o:2.50  T:VOX  spk:V1  lane:L1  raw:CLP001@0.00-2.50  text:"Hola."
 - [ ] **Step 6** — Web-based PLF viewer (Next.js)
 - [ ] **Step 7** — Fine-tune Model A (Qwen2.5-3B) for PLF generation
 - [ ] **Step 8** — PLF-A 1.0 audio parser/writer/validator
-- [ ] **Step 9** — Jimmkarri Voice Creator integration
+- [ ] **Step 9** — Lukuma Voice Creator integration
 
 ## Project structure
 
