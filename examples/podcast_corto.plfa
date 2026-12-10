@@ -1,0 +1,23 @@
+PLF-A1.0 proj:podcast-corto dur:12.40 sr:24000 ch:1 ctx:"A short podcast intro with cloned narration, a designed voice and a music bed." app:jimmkarri appv:0.1
+
+VOICES:
+  V1  nombre:Paulina  kind:cloned  vid:v_123  lang:es  desc:cloned-spanish-warm
+  V2  nombre:Ana  kind:designed  vid:v_456  lang:es  desc:designed-female-young
+
+LANES:
+  L1  nombre:Voz  gain:1.00  mute:0
+  L2  nombre:Música  gain:0.80  mute:0
+  L3  nombre:SFX  gain:1.00  mute:0
+
+CLIPS:
+  CLP001  file:assets/clip_001.wav  dur:3.60  sr:24000  ch:1  origin:generated  voice:V1
+  CLP002  file:assets/clip_002.wav  dur:3.80  sr:24000  ch:1  origin:generated  voice:V2
+  CLP003  file:assets/music_bed.wav  dur:12.40  sr:24000  ch:1  origin:import
+  CLP004  file:assets/whoosh.wav  dur:0.60  sr:24000  ch:1  origin:import
+
+i:0.00   o:3.60   T:VOX  spk:V1  lane:L1  raw:CLP001@0.00-3.60  gain:1.00  fade_i:0.05  fade_o:0.10  text:"Hola, bienvenidos al podcast."  steps:32  guidance:2.0
+i:0.00   o:12.40  T:MUS  lane:L2  src:ambient-piano-bed  dieg:ND  lvl:2  mood:mel  raw:CLP003@0.00-12.40  gain:0.50  fade_i:0.50  fade_o:1.00
+i:0.00   o:12.40  T:TAG  lbl:podcast,intro,local-ai
+i:0.00   o:12.40  T:USR  type:inst  "Mantener un tono cercano; el contexto está en inglés para la AI."
+i:4.00   o:7.80   T:VOX  spk:V2  lane:L1  raw:CLP002@0.00-3.80  name:Presentación  gain:1.00  fade_i:0.05  fade_o:0.15  text:"Hoy hablamos de voces locales."  steps:32  guidance:2.0  instruct:"female, young adult"
+i:7.80   o:8.40   T:SFX  lane:L3  src:whoosh-transition  dieg:ND  lvl:2  raw:CLP004@0.00-0.60  gain:0.80

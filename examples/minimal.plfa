@@ -1,0 +1,12 @@
+PLF-A1.0 proj:minimal dur:2.50 sr:24000 ch:1 ctx:"Minimal one-clip voice test." app:jimmkarri appv:0.1
+
+VOICES:
+  V1  nombre:Demo  kind:cloned  lang:es  desc:cloned-spanish-neutral
+
+LANES:
+  L1  nombre:Voz  gain:1.00  mute:0
+
+CLIPS:
+  CLP001  file:assets/demo.wav  dur:2.50  sr:24000  ch:1  origin:history
+
+i:0.00  o:2.50  T:VOX  spk:V1  lane:L1  raw:CLP001@0.00-2.50  gain:1.00  fade_i:0.05  fade_o:0.05  text:"Hola."

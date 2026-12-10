@@ -70,6 +70,7 @@ i:8.00    o:11.00   T:TAG  lbl:dialogue,waiting
 | `project.edit.plf` | Edited timeline (the cut) |
 | `project.raw.plf` | Raw footage index (all rushes) |
 | `project.manifest.plf` | Multi-version project index (optional) |
+| `project.plfa` | PLF-A 1.0 audio-only project timeline |
 
 Raw and edit files are linked via the `ref:` field. Versions are separate `.edit.plf` files — no internal versioning.
 
@@ -92,6 +93,47 @@ PLF uses 10 track types to describe every layer of a video:
 
 All entries share the structure: `i:{in_seconds} o:{out_seconds} T:{type} [type-specific fields]`
 
+## PLF-A — Audio variant
+
+**PLF-A 1.0** is a standalone audio-only variant for voice-over, dialogue,
+music, ambience and sound effects. It keeps PLF's flat, LLM-friendly structure
+but drops video fields (`fps`, `ar`, `SCENES`) and adds audio-native tracks,
+lanes, fades and relative asset paths.
+
+- Extension: `.plfa`
+- Marker: `PLF-A1.0`
+- Full spec: [`spec/PLF-A_FORMAT_v1.0.md`](spec/PLF-A_FORMAT_v1.0.md)
+- Examples: [`minimal.plfa`](examples/minimal.plfa) and
+  [`podcast_corto.plfa`](examples/podcast_corto.plfa)
+
+| T: | Purpose |
+|----|---------|
+| `VOX` | Generated voice clip with voice ID, text and generation params |
+| `DLG` | Imported or external dialogue / voice clip |
+| `MUS` | Music |
+| `AMB` | Ambient audio |
+| `SFX` | Sound effect |
+| `AUD` | Generic audio |
+| `TAG` | Semantic tag |
+| `USR` | Notes, instructions and questions for AI |
+
+Minimal example:
+
+```
+PLF-A1.0 proj:minimal dur:2.50 sr:24000 ch:1 ctx:"Minimal one-clip voice test."
+
+VOICES:
+  V1  nombre:Demo  kind:cloned  lang:es
+
+LANES:
+  L1  nombre:Voz  gain:1.00  mute:0
+
+CLIPS:
+  CLP001  file:assets/demo.wav  dur:2.50  sr:24000  ch:1  origin:history
+
+i:0.00  o:2.50  T:VOX  spk:V1  lane:L1  raw:CLP001@0.00-2.50  text:"Hola."
+```
+
 ## Roadmap
 
 - [ ] **Step 1** — Validate Model B (LLM query engine) with example PLF files
@@ -101,6 +143,8 @@ All entries share the structure: `i:{in_seconds} o:{out_seconds} T:{type} [type-
 - [ ] **Step 5** — Model B API wrapper (Groq / Together.ai)
 - [ ] **Step 6** — Web-based PLF viewer (Next.js)
 - [ ] **Step 7** — Fine-tune Model A (Qwen2.5-3B) for PLF generation
+- [ ] **Step 8** — PLF-A 1.0 audio parser/writer/validator
+- [ ] **Step 9** — Jimmkarri Voice Creator integration
 
 ## Project structure
 
@@ -116,8 +160,8 @@ plf/
   vector/           # LanceDB semantic search
   model_b/          # LLM API client
   viewer/           # Web viewer (Next.js)
-  spec/             # Format specification and vocabulary
-  examples/         # Reference .plf files
+  spec/             # Format specifications and vocabulary
+  examples/         # Reference .plf and .plfa files
 ```
 
 ## License

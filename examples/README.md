@@ -1,7 +1,36 @@
 # Example PLF files
 
-This directory contains reference `.plf` files used as ground truth for
-parser development, format validation, and AI model testing.
+This directory contains reference `.plf` and `.plfa` files used as ground truth
+for parser development, format validation, and AI model testing.
+
+## PLF-A examples
+
+### minimal.plfa
+
+- **Duration:** 2.50s
+- **Voices:** 1 cloned
+- **Lanes:** 1
+- **Clips:** 1
+
+The smallest valid PLF-A 1.0 document: one generated voice clip on one lane.
+
+### podcast_corto.plfa
+
+- **Duration:** 12.40s
+- **Voices:** 1 cloned + 1 designed
+- **Lanes:** voice, music, SFX
+- **Clips:** 2 generated voices + music bed + whoosh
+
+A short podcast intro covering:
+
+- cloned and designed `T:VOX` clips;
+- a music bed on a separate lane with gain and fades;
+- a `T:SFX` transition;
+- `T:TAG` for semantic search;
+- `T:USR type:inst` for AI instructions;
+- relative assets under `assets/`.
+
+## PLF video examples
 
 ## sol_en_playa.edit.plf
 
